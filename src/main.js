@@ -2049,6 +2049,46 @@ const ACOES_JUVENTUDE = [
       },
     ],
   },
+
+  {
+    id: "torneio-de-penaltis",
+    title: "2º Torneio de Pênaltis",
+    logo: "/torneio_de_penaltis/torneio_de_penaltis_logo.webp",
+    date: "Dezembro de 2026",
+    location: "Campo do Riachão",
+    stats: "Parceria com Secretaria do Esporte",
+    videoUrl: "",
+    testimonialKey: "Torneio",
+    details:
+      "A segunda edição do Torneio de Pênaltis foi realizada no Campo do Riachão, no povoado Riachão, por meio de uma parceria entre a Secretaria Municipal de Juventude e a Secretaria Municipal de Esporte. Dando continuidade ao trabalho iniciado na primeira edição, a iniciativa reuniu jovens atletas e moradores da comunidade em um momento marcado pelo espírito esportivo, lazer e integração.",
+    objectives:
+      "Promover e fortalecer a prática esportiva no povoado Riachão, garantindo a continuidade das ações de incentivo ao esporte iniciadas na edição anterior. O evento busca integrar os jovens da região, valorizar os talentos locais e proporcionar uma programação saudável de lazer e protagonismo juvenil.",
+    galerias: [
+      {
+        tituloSecao: "Disputas e integração esportiva no Campo do Riachão",
+        evidences: [
+          {
+            title: "2º Torneio de Pênaltis no Povoado Riachão",
+            image: "/torneio_de_penaltis/torneio_de_penaltis_3.webp",
+            tag1: "Esporte",
+            tag2: "Riachão",
+          },
+          {
+            title: "Parceria com a Secretaria Municipal de Esporte",
+            image: "/torneio_de_penaltis/torneio_de_penaltis_2.webp",
+            tag1: "Juventude",
+            tag2: "Integração",
+          },
+          {
+            title: "Jovens atletas em ação durante o torneio",
+            image: "/torneio_de_penaltis/torneio_de_penaltis_1.webp",
+            tag1: "Lazer",
+            tag2: "2ª Edição",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 // --- SVG ICON PROVIDER ---
@@ -2728,6 +2768,10 @@ function renderHome() {
             </a>
             <a href="#/acao/mais-sangue-mais-vida" class="shrink-0 h-26 md:h-40 flex items-center justify-center snap-center focus:outline-none focus:ring-4 focus:ring-blue-500/30 rounded-2xl">
             <img src="mais_sangue_mais_vida.webp" alt="Mais Sangue Mais Vida" class="max-h-full w-auto object-contain hover:scale-90 transition-transform duration-300 drop-shadow-md" />
+            </a>
+            </a>
+            <a href="#/acao/torneio-de-penaltis" class="shrink-0 h-26 md:h-40 flex items-center justify-center snap-center focus:outline-none focus:ring-4 focus:ring-blue-500/30 rounded-2xl">
+            <img src="/torneio_de_penaltis/torneio_de_penaltis_logo.webp" alt="2º Torneio de Penaltis" class="max-h-full w-auto object-contain hover:scale-90 transition-transform duration-300 drop-shadow-md" />
             </a>
             </div>
           </div>
@@ -3643,7 +3687,7 @@ function renderAcaoDetails(id) {
   const titleWords = acao.title.split(" ");
   const titleFirstPart = titleWords.slice(0, -1).join(" ");
   const titleLastWord = titleWords.slice(-1).join("");
-  const testimonialsHeadingText = "O que dizem sobre esta ação";
+  const testimonialsHeadingText = "O que dizem sobre as ações";
 
   let testimonialsCardsHtml = "";
   relatedTestimonials.forEach((t, i) => {
